@@ -1,0 +1,33 @@
+{
+  "id": "mongo",
+  "recipe": "mongo-v1",
+  "version": "7.0.48.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-mongo#readme",
+  "official": "https://www.mongodb.com/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "MongoDB Community",
+      "auth": "MongoDB and contributors",
+      "descript": "Store and query BSON documents with an authenticated MongoDB Community server.",
+      "important": "MongoDB listens on port 19217. Review the CPU requirements and retrieve the generated administrator password before connecting.",
+      "release_note": "Initial TOS release based on MongoDB Community 7.0.48."
+    },
+    "zh-cn": {
+      "name": "MongoDB Community",
+      "auth": "MongoDB 及贡献者",
+      "descript": "使用带身份验证的 MongoDB 社区版存储和查询 BSON 文档。",
+      "important": "MongoDB 使用 19217 端口。请核对处理器要求，并按使用说明获取初始管理口令。",
+      "release_note": "基于 MongoDB 社区版 7.0.48 的首个 TOS 版本。"
+    },
+    "zh-hk": {
+      "name": "MongoDB Community",
+      "auth": "MongoDB 及貢獻者",
+      "descript": "使用具身分驗證的 MongoDB 社群版儲存和查詢 BSON 文件。",
+      "important": "MongoDB 使用 19217 連接埠。請核對處理器要求，並依使用說明取得初始管理密碼。",
+      "release_note": "以 MongoDB 社群版 7.0.48 為基礎的首個 TOS 版本。"
+    }
+  }
+}

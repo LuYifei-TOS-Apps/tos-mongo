@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="MongoDB Community">
+  <rect x="16" y="16" width="224" height="224" rx="45" fill="#174738"/>
+  <path d="M77 71h70l32 35v81H77Z" fill="#bee8ce" stroke="#bee8ce" stroke-linejoin="round" stroke-width="10"/>
+  <path d="M147 72v34h31m-75 31h50m-50 21h39" fill="none" stroke="#174738" stroke-linecap="round" stroke-linejoin="round" stroke-width="9"/>
+</svg>
