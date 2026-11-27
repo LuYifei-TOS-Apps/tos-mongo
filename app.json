@@ -1,7 +1,7 @@
 {
   "id": "mongo",
-  "recipe": "mongo-v1",
-  "version": "7.0.48.1",
+  "recipe": "mongo-v2",
+  "version": "7.0.48.2",
   "publisher": "Lu Yifei",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-mongo#readme",
   "official": "https://www.mongodb.com/",
@@ -11,23 +11,23 @@
     "en-us": {
       "name": "MongoDB Community",
       "auth": "MongoDB and contributors",
-      "descript": "Store and query BSON documents with an authenticated MongoDB Community server.",
-      "important": "MongoDB listens on port 19217. Review the CPU requirements and retrieve the generated administrator password before connecting.",
-      "release_note": "Initial TOS release based on MongoDB Community 7.0.48."
+      "descript": "Store and query BSON documents in MongoDB Community. On arm64, requires ARMv8.2-A or later.",
+      "important": "On x86_64, check MongoDB's AVX and microarchitecture requirements. Connect on port 19217 with the generated administrator password.",
+      "release_note": "Initialize the database and administrator password as MongoDB's non-root UID 999."
     },
     "zh-cn": {
       "name": "MongoDB Community",
       "auth": "MongoDB 及贡献者",
-      "descript": "使用带身份验证的 MongoDB 社区版存储和查询 BSON 文档。",
-      "important": "MongoDB 使用 19217 端口。请核对处理器要求，并按使用说明获取初始管理口令。",
-      "release_note": "基于 MongoDB 社区版 7.0.48 的首个 TOS 版本。"
+      "descript": "使用 MongoDB 社区版存储和查询 BSON 文档。arm64 设备需 ARMv8.2-A 或更新架构。",
+      "important": "x86_64 需满足 MongoDB 的 AVX 和微架构要求。请使用初始管理密码连接 19217 端口。",
+      "release_note": "以 MongoDB 的非 root UID 999 初始化数据库和管理员密码。"
     },
     "zh-hk": {
       "name": "MongoDB Community",
       "auth": "MongoDB 及貢獻者",
-      "descript": "使用具身分驗證的 MongoDB 社群版儲存和查詢 BSON 文件。",
-      "important": "MongoDB 使用 19217 連接埠。請核對處理器要求，並依使用說明取得初始管理密碼。",
-      "release_note": "以 MongoDB 社群版 7.0.48 為基礎的首個 TOS 版本。"
+      "descript": "使用 MongoDB 社群版儲存和查詢 BSON 文件。arm64 裝置需 ARMv8.2-A 或更新架構。",
+      "important": "x86_64 需符合 MongoDB 的 AVX 和微架構要求。請使用初始管理密碼連線至 19217 連接埠。",
+      "release_note": "以 MongoDB 的非 root UID 999 初始化資料庫和管理員密碼。"
     }
   }
 }
